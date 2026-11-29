@@ -50,7 +50,7 @@ pingy/
 ## Credits
 
 Made by [@tatssuya0](https://github.com/tatssuya0).
-Built together with [Claude](https://claude.ai), an AI assistant by Anthropic.
+Built together with [Claude Fable 5.2](https://claude.ai),
 Speed tests run on [Cloudflare's](https://speed.cloudflare.com) network.
 
 ## License
