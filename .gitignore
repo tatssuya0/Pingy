@@ -1,0 +1,5 @@
+web-ext-artifacts/
+*.xpi
+.DS_Store
+Thumbs.db
+.vscode/
