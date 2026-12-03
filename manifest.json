@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "Pingy",
+  "version": "1.0.1",
+  "description": "A simple internet speed test: ping, jitter, download and upload in one click.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pingy-cd37fabd@extension",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  },
+  "icons": {
+    "48": "icons/pingy.svg",
+    "96": "icons/pingy.svg"
+  },
+  "permissions": [
+    "storage",
+    "https://speed.cloudflare.com/*"
+  ],
+  "browser_action": {
+    "default_title": "Pingy: test your internet speed",
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/pingy.svg"
+  }
+}
